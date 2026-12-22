@@ -150,4 +150,4 @@ de campana.
 
 ---
 
-*Hecho con Cabildo -- herramientas de campana gratuitas y de codigo abierto para el resto de nosotros.*
+*Hecho con Cabildo -- herramientas de campana gratuitas y de codigo publico para el resto de nosotros.*

@@ -149,4 +149,4 @@ tech contact.
 
 ---
 
-*Built with Cabildo — free, open-source campaign tools for the rest of us.*
+*Built with Cabildo — free, public-source campaign tools for the rest of us.*

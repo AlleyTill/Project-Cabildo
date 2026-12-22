@@ -235,4 +235,4 @@ To add a new capability: write a module, add it to `briefing.py`, done.
 ---
 
 *Built by CC (Coalition Code) — Liberation Labs / THCoalition*
-*MIT License — fork it, help your neighbor run for office.*
+*Hippocratic License 3.0 + SAFE-AI ([LICENSE.md](LICENSE.md)) — fork it, help your neighbor run for office.*

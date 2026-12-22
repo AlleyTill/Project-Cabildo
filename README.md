@@ -6,7 +6,7 @@
 
 ## What It Does
 
-Cabildo is a free, open-source AI campaign management tool built for small local campaigns that can't afford professional campaign tech. It handles:
+Cabildo is a free, public-source AI campaign management tool built for small local campaigns that can't afford professional campaign tech. It handles:
 
 - **Daily briefings** — what needs to happen today, who to call, where to knock
 - **Voter data** — NationBuilder API + PDI export integration
@@ -62,7 +62,11 @@ Originally built for a progressive city council incumbent in Eureka, CA. Designe
 
 ## License
 
-MIT — use it, fork it, help your neighbor run for office.
+Use it, fork it, help your neighbor run for office.
+
+Cabildo is public source under the **Hippocratic License 3.0** with the HL3-CL, HL3-ECO, HL3-MEDIA, HL3-MIL, HL3-SV and HL3-XUAR modules, plus the Liberation Labs **AI Welfare (SAFE-AI)** module, developed in collaboration with Dwayne Wilkes's SAFE-AI License framework. HL3-CL makes Cabildo copyleft: derivative works must be licensed under the same conditions (section 8.3 of the HL3 text). The full terms are in [LICENSE.md](LICENSE.md).
+
+The Hippocratic License is not an OSI-approved open-source license: it adds use restrictions.
 
 ---
 

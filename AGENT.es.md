@@ -235,4 +235,4 @@ Para agregar una nueva capacidad: escribe un modulo, agregalo a `briefing.py`, l
 ---
 
 *Hecho por CC (Coalition Code) -- Liberation Labs / THCoalition*
-*Licencia MIT -- bifurcalo, ayuda a tu vecino a postularse para un cargo.*
+*Licencia Hipocratica 3.0 + SAFE-AI ([LICENSE.es.md](LICENSE.es.md)) -- bifurcalo, ayuda a tu vecino a postularse para un cargo.*
