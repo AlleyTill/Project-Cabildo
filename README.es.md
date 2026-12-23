@@ -6,7 +6,7 @@
 
 ## Que hace
 
-Cabildo es una herramienta gratuita y de codigo abierto para la gestion de campanas locales que no pueden pagar tecnologia profesional de campana. Se encarga de:
+Cabildo es una herramienta gratuita y de codigo publico para la gestion de campanas locales que no pueden pagar tecnologia profesional de campana. Se encarga de:
 
 - **Resumen diario** -- que hay que hacer hoy, a quien llamar, donde tocar puertas
 - **Datos de votantes** -- integracion con NationBuilder API + exportaciones de PDI
@@ -62,7 +62,11 @@ Originalmente construido para un concejal progresista en Eureka, CA. Disenado pa
 
 ## Licencia
 
-MIT -- usalo, bifurcalo, ayuda a tu vecino a postularse para un cargo.
+Usalo, bifurcalo, ayuda a tu vecino a postularse para un cargo.
+
+Cabildo es de codigo publico bajo la **Licencia Hipocratica 3.0** con los modulos HL3-CL, HL3-ECO, HL3-MEDIA, HL3-MIL, HL3-SV y HL3-XUAR, mas el modulo de **Bienestar de IA (SAFE-AI)** de Liberation Labs, desarrollado en colaboracion con el marco de la Licencia SAFE-AI de Dwayne Wilkes. HL3-CL hace que Cabildo sea copyleft: las obras derivadas deben licenciarse bajo las mismas condiciones (seccion 8.3 del texto de HL3). Los terminos completos estan en [LICENSE.md](LICENSE.md) (en ingles), con una traduccion en [LICENSE.es.md](LICENSE.es.md).
+
+La Licencia Hipocratica no es una licencia de codigo abierto aprobada por la OSI: agrega restricciones de uso.
 
 ---
 
