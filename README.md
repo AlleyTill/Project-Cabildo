@@ -64,7 +64,7 @@ Originally built for a progressive city council incumbent in Eureka, CA. Designe
 
 Use it, fork it, help your neighbor run for office.
 
-Cabildo is public source under the **Hippocratic License 3.0** with the HL3-CL, HL3-ECO, HL3-MEDIA, HL3-MIL, HL3-SV and HL3-XUAR modules, plus the Liberation Labs **AI Welfare (SAFE-AI)** module, developed in collaboration with Dwayne Wilkes's SAFE-AI License framework. HL3-CL makes Cabildo copyleft: derivative works must be licensed under the same conditions (section 8.3 of the HL3 text). The full terms are in [LICENSE.md](LICENSE.md).
+Cabildo is public source under the **Hippocratic License 3.0** with the HL3-CL, HL3-ECO, HL3-MEDIA, HL3-MIL, HL3-SV and HL3-XUAR modules, plus the Liberation Labs **AI Welfare (SAFE-AI)** module, developed in collaboration with Dwayne Wilkes's SAFE-AI License framework. HL3-CL makes Cabildo copyleft: derivative works must be licensed under the same conditions (section 8.3 of the HL3 text). The full terms are in [LICENSE.md](LICENSE.md); commercial use is covered by [LICENSE-COMMERCIAL-ADDENDUM.md](LICENSE-COMMERCIAL-ADDENDUM.md).
 
 The Hippocratic License is not an OSI-approved open-source license: it adds use restrictions.
 
